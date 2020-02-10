@@ -35,12 +35,20 @@ n_chain = 20
 |:---|:---|:---|:---|
 |k_min|integer|1|Minimum number of layers (excluding seawater and bottom half-space)|
 |k_max|integer|21|Maximum number of layers (excluding seawater and bottom half-space)| 
+|z_min| double precision|0.0|Minimum layer interface depth beneath the sea level (km)|
+|z_min| double precision|70.0|Maximum layer interface depth beneath the sea level (km)|
 |slove_vp|logical|F|T: solve for Vp, F: Vp is scaled to Vs|
-|vp_min|double precision|4.5|Minimum P-wave velocity (km/s)|
-|vp_max|double precision|9.0|Maximum P-wave velocity (km/s)|
-|vs_min|double precision|2.5|Minimum S-wave velocity (km/s)|
-|vs_max|double precision|5.0|Maximum S-wave velocity (km/s)|
+|vp_min|double precision|4.5|Minimum Vp (km/s)|
+|vp_max|double precision|9.0|Maximum Vp (km/s)|
+|vs_min|double precision|2.5|Minimum Vs (km/s)|
+|vs_max|double precision|5.0|Maximum Vs (km/s)|
 
+### Parameters for random perturbations
+|Parameter's name|Type|Default value|Description|
+|:---|:---|:---|:---|
+|dev_z|double precision|0.1|Standard deviation for random perturbation added to layer interface (km)| 
+|dev_vp|double precision|0.04|Standard deviation for random perturbation added to Vp (km/s)|
+|dev_vs|double precision|0.02|Standard deviation for random perturbation added to Vs (km/s)|
 
 
 
