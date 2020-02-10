@@ -18,7 +18,7 @@ n_chain = 20
 ## Parameter list
 ### General parameters for MCMC
 |Parameter's name|Type|Default value|Description|
-|---|---|---|---|
+|:---|:---|:---|:---|
 |n_iter|double precision||Total iteration number|
 
 
