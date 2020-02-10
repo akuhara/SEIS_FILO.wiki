@@ -37,7 +37,7 @@ n_chain = 20
 |k_max|integer|21|Maximum number of layers (excluding seawater and bottom half-space)| 
 |z_min| double precision|0.0|Minimum layer interface depth beneath the sea level (km)|
 |z_min| double precision|70.0|Maximum layer interface depth beneath the sea level (km)|
-|slove_vp|logical|F|T: solve for Vp, F: Vp is scaled to Vs|
+|solve_vp|logical|F|T: solve for Vp, F: Vp is scaled to Vs|
 |vp_min|double precision|4.5|Minimum Vp (km/s)|
 |vp_max|double precision|9.0|Maximum Vp (km/s)|
 |vs_min|double precision|2.5|Minimum Vs (km/s)|
