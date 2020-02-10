@@ -42,6 +42,10 @@ n_chain = 20
 |vp_max|double precision|9.0|Maximum Vp (km/s)|
 |vs_min|double precision|2.5|Minimum Vs (km/s)|
 |vs_max|double precision|5.0|Maximum Vs (km/s)|
+|n_bin_z|integer|50|Number of depth bins to construct posterior probability|
+|n_bin_vp|integer|50|Number of Vp bins to construct posterior probability|
+|n_bin_vs|integer|50|Number of Vs bins to construct posterior probability|
+ 
 
 ### Parameters for random perturbations
 |Parameter's name|Type|Default value|Description|
