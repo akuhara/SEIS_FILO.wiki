@@ -35,6 +35,14 @@ n_chain = 20
 |:---|:---|:---|:---|
 |k_min|integer|1|Minimum number of layers (excluding seawater and bottom half-space)|
 |k_max|integer|21|Maximum number of layers (excluding seawater and bottom half-space)| 
+|slove_vp|logical|F|T: solve for Vp, F: Vp is scaled to Vs|
+|vp_min|double precision|4.5|Minimum P-wave velocity (km/s)|
+|vp_max|double precision|9.0|Maximum P-wave velocity (km/s)|
+|vs_min|double precision|2.5|Minimum S-wave velocity (km/s)|
+|vs_max|double precision|5.0|Maximum S-wave velocity (km/s)|
+
+
+
 
 
 
