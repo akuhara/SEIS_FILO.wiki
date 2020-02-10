@@ -19,7 +19,10 @@ n_chain = 20
 ### General parameters for MCMC
 |Parameter's name|Type|Default value|Description|
 |:---|:---|:---|:---|
-|n_iter|double precision||Total iteration number|
+|n_iter|integer||Total iteration number, including burn-in period|
+|n_burn|integer||Iteration number for burn-in period|
+|n_corr|integer||Interval of iterations at which the sampled model is saved|
+
 
 
 
