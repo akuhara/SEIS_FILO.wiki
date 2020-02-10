@@ -46,6 +46,11 @@ n_chain = 20
 |n_bin_vp|integer|50|Number of Vp bins to construct posterior probability|
 |n_bin_vs|integer|50|Number of Vs bins to construct posterior probability|
  
+### Parameters for ocean layer
+|Parameter's name|Type|Default value|Description|
+|:---|:---|:---|:---|
+|is_ocean|logical|F|T: Top layer is ocean and station on the ocean-bottom, F: No ocean layer|
+|ocean_thick|double precision|0.0|Thickness of the ocean layer (km)|
 
 ### Parameters for random perturbations
 |Parameter's name|Type|Default value|Description|
