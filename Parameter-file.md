@@ -59,6 +59,21 @@ n_chain = 20
 |dev_vp|double precision|0.04|Standard deviation for random perturbation added to Vp (km/s)|
 |dev_vs|double precision|0.02|Standard deviation for random perturbation added to Vs (km/s)|
 
+### Parameters for receiver functions
+|Parameter's name|Type|Default value|Description|
+|:---|:---|:---|:---|
+|n_smp|integer|None|Number of elements for receiver functions|
+|delta|double precision|None| Sampling interval for receiver functions (s)| 
+|rayp|double precision|None| Ray parameter (s/km)|
+|a_gauss|double precision|None|Gaussian low-pass filter parameter|
+|t_pre|double precision|None|Time length preceding the direct P arrival on receiver functions (s)|
+|phase|character(len=1)|None|Phase type (P or S)|
+|deconv_flag|logical|None|Synthetic radial-component receiver functions are calculated T: WITH deconvolution by vertical component, F: WITHOUT deconvolution|
+|correct_amp|logical|None|T: Compensate for energy loss by Gaussian low-pass filter, F: Do not compensate for it|
+ 
+
+
+
 
 
 
