@@ -9,5 +9,5 @@ The appropriate locations of the above libraries must be specified in `src/Makef
 
 * [Open MPI](https://www.open-mpi.org/)
 
-It is recommended to compile Open MPI with GNU Fortran compiler (__i.e.__, `gfortran`). In that case, you can use Makefile without changing compiler options.
+It is recommended to compile Open MPI with GNU Fortran compiler (_i.e._, `gfortran`). In that case, you can use Makefile without changing compiler options.
 
