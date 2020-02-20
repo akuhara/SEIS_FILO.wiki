@@ -19,8 +19,9 @@ model parameters (i.e., the number of layers) is automatically selected based on
 complexity. The parallel tempering technique is also implemented to enhance the conversion 
 rate. The source codes are written in a modern Fortran programming style (i.e., objective-oriented programming) a low-maintenance and easy expansion in the future.
 
-
-
-
-## Input
+## Contents
+### Before use
+* [Requirements]()
+### How to use
+#### Input files 
 * [Parameter file](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-file)
