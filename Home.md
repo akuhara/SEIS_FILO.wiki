@@ -5,5 +5,9 @@ __Seismological inversion tools for flat and isotropic layered structures in the
 * [Overview](https://github.com/akuhara/SEIS_FILO/wiki/Overview)
 * [Requirements](https://github.com/akuhara/SEIS_FILO/wiki/Requirements)
 ## How to Use
-* __Input files__ 
+* __Inputs__ 
     * [Parameter file](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-file)
+    * Parameter list
+    * Velocity model file
+    * 
+    
