@@ -7,7 +7,7 @@ __Seismological inversion tools for flat and isotropic layered structures in the
 * [Compile](https://github.com/akuhara/SEIS_FILO/wiki/Compile)
 * [Terms of Use](https://github.com/akuhara/SEIS_FILO/wiki/Terms-of-Use)
 
-## Contents of this package
+## Contents of Package
 * __recv_func_fwd:__ Synthetic calculation code of receiver functions
 * __disper_fwd:__ Synthetic calculation code of surface wave dispersion curves
 * __joint_inv:__ Transdimensional joint inversion code of receiver functions and surface wave dispersion curves
