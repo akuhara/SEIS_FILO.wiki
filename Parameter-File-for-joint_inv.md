@@ -2,7 +2,7 @@
 
 The inversion program, `joint_inv`, read parameters from an ASCII-format parameter file. The path to the parameter file must be given as the first command-line argument:
 
-`mpirun -np 20 SEIS_FILO/bin/rayleigh_inv params.in`.
+`mpirun -np 20 SEIS_FILO/bin/joint_inv [path to parameter file]`.
 
 ## Format
 * Specify one parameter per line
