@@ -17,10 +17,17 @@ This package includes:
 
 ## How to Use
 * __Inputs__ 
-    * Parameter file
-        * recv_func_fwd.in
-        * disper_fwd.in
-        * joint_inv.in
-    * Velocity model file
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
+    * Parameter file
+        * recv_func_fwd.param
+        * disper_fwd.param
+        * joint_inv.param
+    * Observation summary file
+        * recv_func.obs
+        * disper.obs
+    * Observed data file
+        * Receiver functions
+        * Dispersion curves
+    * Velocity model file
+
     
