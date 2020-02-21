@@ -36,7 +36,30 @@ The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 ### n_smp
 The number of elements in receiver functions.
 * Type: Integer
- 
+
+### delta
+The sampling interval of receiver functions (sec).
+* Type: Double precision
+
+### rayp
+Ray parameter (s*km^-1).
+* Type: Double precision
+
+### a_gauss
+The parameter for the Gaussian low-pass filter.
+* Type: Double precision
+
+### rf_phase
+The phase-type of receiver functions: P (P-wave); S (S-wave).
+* Type: Characeter (length=1)
+
+### deconv_flag
+Whether the forward computation accompanies deconvolution (T or .true.) or not (F or .false.). For deconv_flag=T, receiver functions are computed by the deconvolution of the radial-component deconvolved by the vertical component. For deconv_flag=F, the output is the radial-component impulse response. 
+* Type: Logical
+
+### correct_amp
+Whether the observed receiver functions (input data) is corrected for the energy loss by the Gaussian low-pass filter.
+* Type: Logical
 
 ## MCMC
 ### n_iter
