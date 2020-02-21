@@ -32,6 +32,12 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
+## Receiver function
+### n_smp
+The number of elements in receiver functions.
+* Type: Integer
+ 
+
 ## MCMC
 ### n_iter
 The number of total iterations for the inversion, which includes the burn-in period.
@@ -46,7 +52,7 @@ The interation interval at whith the sampled model is saved. This is useful to a
 * Type: Integer
 
 ### n_proc
-The number of processes. __NOTE:__ this parameter should be passed as command line arugment: `mpirun -np [n_proc] bin/joint_int joint_inv.in`, for example. DONOT put this parameter in any input files.
+The number of processes. __NOTE:__ this parameter should be passed as command line arugment: `mpirun -np [n_proc] bin/joint_int joint_inv.in`, for example. ❌ DONOT put this parameter in any input files.
 * Type: Integer
 
 ### n_chain
