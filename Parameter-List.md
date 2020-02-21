@@ -4,9 +4,9 @@
 
 |Program|Where to specify|
 |:---|:---|
-|`disper_fwd`|parameter file (`disper_fwd.in`)|
+|`disper_fwd`|parameter file (`disper_fwd.param`)|
 |`recv_func_fwd`|N/A|
-|`joint_inv`|observation file (`disper_obs.in`)|
+|`joint_inv`|observation summary file (`disper.obs`)|
 ### fmin
 The minimum frequency of a dispersion curve (Hz).
 * Type: Double precision
@@ -43,8 +43,8 @@ The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 |Program|Where to specify|
 |:---|:---|
 |`disper_fwd`|N/A|
-|`recv_func_fwd`|parameter file (`recv_func_fwd.in`)|
-|`joint_inv`|observation file (`recv_func_obs.in`)|
+|`recv_func_fwd`|parameter file (`recv_func_fwd.param`)|
+|`joint_inv`|observation summary file (`recv_func.obs`)|
 
 ### n_smp
 The number of elements in receiver functions.
