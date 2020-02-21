@@ -54,12 +54,12 @@ The phase-type of receiver functions: P (P-wave); S (S-wave).
 * Type: Characeter (length=1)
 
 ### deconv_flag
-Whether the forward computation accompanies deconvolution (T or .true.) or not (F or .false.). For deconv_flag=T, receiver functions are computed by the deconvolution of the radial-component deconvolved by the vertical component. For deconv_flag=F, the output is the radial-component impulse response. 
-* Type: Logical
+Whether the forward computation accompanies deconvolution (T) or not (F). For deconv_flag=T, receiver functions are computed by the deconvolution of the radial-component deconvolved by the vertical component. For deconv_flag=F, the output is the radial-component impulse response. 
+* Type: Logical (T or F)
 
 ### correct_amp
 Whether the observed receiver functions (input data) is corrected for the energy loss by the Gaussian low-pass filter.
-* Type: Logical
+* Type: Logical (T or F)
 
 ## MCMC
 ### n_iter
