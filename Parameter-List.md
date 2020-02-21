@@ -1,5 +1,5 @@
 # Parameter List
-
+## Surface wave
 ### fmin
 The minimum frequency of a dispersion curve (Hz).
 * Type: Double precision
