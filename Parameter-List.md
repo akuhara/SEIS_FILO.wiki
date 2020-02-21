@@ -1,5 +1,10 @@
 # Parameter List
 ## Surface wave
+|Programe|Where to specify|
+|:---|:---|
+|`disper_fwd`|parameter file (`disper_fwd.in`)|
+|`recv_func_fwd`|N/A|
+|`joint_inv`|observation file (`disper_obs.in`)|
 ### fmin
 The minimum frequency of a dispersion curve (Hz).
 * Type: Double precision
@@ -33,6 +38,12 @@ The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
 ## Receiver function
+|Programe|Where to specify|
+|:---|:---|
+|`disper_fwd`|N/A|
+|`recv_func_fwd`|parameter file (`recv_func_fwd.in`)|
+|`joint_inv`|observation file (`recv_func_obs.in`)|
+
 ### n_smp
 The number of elements in receiver functions.
 * Type: Integer
@@ -66,6 +77,12 @@ Whether the observed receiver functions (input data) is corrected for the energy
 * Type: Logical (T or F)
 
 ## MCMC
+|Programe|Where to specify|
+|:---|:---|
+|`disper_fwd`|N/A|
+|`recv_func_fwd`|N/A|
+|`joint_inv`|parameter file (`joint_inv.in`)|
+
 ### n_iter
 The number of total iterations for the inversion, which includes the burn-in period.
 * Type: Integer
