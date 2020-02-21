@@ -88,7 +88,43 @@ The number of non-tempered MCMC chains per process.
 
 ### temp_high
 The maximum temperature allowed for parallel tempering scheme. 
-* Type: Double precision  
+* Type: Double precision
+
+### k_min
+The minimum number of layers (excluding the seawater and bottom half-space).
+* Type: Integer
+
+### k_max
+The maximum number of layer interfaces (excluding the seawater and bottom half-space).
+* Type: Integer
+
+### z_min
+The minimum depth of layer interfaces (km below the sea surface). __NOTE:__ z_min must be deeper than the sea bottom for ocean setting.
+* Type: Double precision
+
+### z_max
+The maximum depth of layer interfaces (km below the sea surface).
+* Type: Double precision
+
+### solve_vp
+Whether Vp is solved for (T) or not (F).
+* Type: Logical (T or F).
+
+### vp_min
+The minimum Vp (km/s)
+* Type: Double precision
+
+### vp_max
+The maximum Vp (km/s)
+* Type: Double precision
+
+### vs_min
+The minimum Vs (km/s)
+* Type: Double precision
+
+### vs_max
+The maximum Vs (km/s)
+* Type: Double precision
 
 ### dev_z
 The standard deviation of random perturbation added to layer interfaces (km)
