@@ -2,7 +2,7 @@
 
  ## Surface wave 
 
-|Programe|Where to specify|
+|Program|Where to specify|
 |:---|:---|
 |`disper_fwd`|parameter file (`disper_fwd.in`)|
 |`recv_func_fwd`|N/A|
@@ -40,7 +40,7 @@ The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
 ## Receiver function
-|Programe|Where to specify|
+|Program|Where to specify|
 |:---|:---|
 |`disper_fwd`|N/A|
 |`recv_func_fwd`|parameter file (`recv_func_fwd.in`)|
@@ -79,7 +79,7 @@ Whether the observed receiver functions (input data) is corrected for the energy
 * Type: Logical (T or F)
 
 ## MCMC
-|Programe|Where to specify|
+|Program|Where to specify|
 |:---|:---|
 |`disper_fwd`|N/A|
 |`recv_func_fwd`|N/A|
