@@ -83,7 +83,7 @@ Whether the observed receiver functions (input data) is corrected for the energy
 |:---|:---|
 |`disper_fwd`|N/A|
 |`recv_func_fwd`|N/A|
-|`joint_inv`|parameter file (`joint_inv.in`)|
+|`joint_inv`|parameter file (`joint_inv.param`)|
 
 ### n_iter
 The number of total iterations for the inversion, which includes the burn-in period.
