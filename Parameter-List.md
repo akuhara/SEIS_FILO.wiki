@@ -49,6 +49,10 @@ Ray parameter (s*km^-1).
 The parameter for the Gaussian low-pass filter.
 * Type: Double precision
 
+### t_pre
+Time length (sec) preceding the direct P arrival on receiver functions.
+* Type: Double precision
+
 ### rf_phase
 The phase-type of receiver functions: P (P-wave); S (S-wave).
 * Type: Characeter (length=1)
@@ -89,6 +93,14 @@ The number of non-tempered MCMC chains per process.
 ### temp_high
 The maximum temperature allowed for parallel tempering scheme. 
 * Type: Double precision
+
+### is_ocean
+Whether the velocity strucure has the sea (T) or not(F).
+* Type: Logical (T or F)
+
+### ocean_thick
+Thickness of the ocean layer (km)
+* Type: Double precision 
 
 ### k_min
 The minimum number of layers (excluding the seawater and bottom half-space).
@@ -138,4 +150,5 @@ The standard deviation of random perturbation added to P-wave velocity (km/s)
 The standard deviation of random perturbation added to S-wave velocity (km/s)
 * Type: Double precision
 
+###
 
