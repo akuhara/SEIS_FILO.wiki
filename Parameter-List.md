@@ -150,5 +150,32 @@ The standard deviation of random perturbation added to P-wave velocity (km/s)
 The standard deviation of random perturbation added to S-wave velocity (km/s)
 * Type: Double precision
 
-###
+### n_bin_z
+The number of depth bins to construct the posterior probability.
+* Type: Integer
+
+### n_bin_vp
+The number of Vp bins to construct the posterior probability.
+* Type: Integer
+
+### n_bin_vs
+The number of Vs bins to construct the posterior probability.
+* Type: Integer
+
+### i_seed1
+The number to initialize pseudo-random numbers. The Xorshift algorithm is used for the random number generation. 
+* Type: Integer
+
+### i_seed2
+The number to initialize pseudo-random numbers. The Xorshift algorithm is used for the random number generation. 
+* Type: Integer
+
+### i_seed3
+The number to initialize pseudo-random numbers. The Xorshift algorithm is used for the random number generation. 
+* Type: Integer
+
+### i_seed4
+The number to initialize pseudo-random numbers. The Xorshift algorithm is used for the random number generation. 
+* Type: Integer
+
 
