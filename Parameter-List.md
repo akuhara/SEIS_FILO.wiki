@@ -1,5 +1,9 @@
 # Parameter List
-## Surface wave
+<details>
+<summary> 
+ ## Surface wave 
+</summary>
+
 |Programe|Where to specify|
 |:---|:---|
 |`disper_fwd`|parameter file (`disper_fwd.in`)|
@@ -36,6 +40,8 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 ### n_mode
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
+
+</details>
 
 ## Receiver function
 |Programe|Where to specify|
