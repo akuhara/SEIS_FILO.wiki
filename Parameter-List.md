@@ -20,3 +20,18 @@ The minimum phase velocity (km/s). This value is used as the starting point of t
 The maximum phase velocity (km/s).
 * Type: Double precision
 
+### dc
+The phase velocity interval (km/s) used for the root search. This interval is used in the first-step rough search for zero crossings. The second-step binary search follows this rough search.
+* Type: Double precision
+
+### disp_phase
+The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayleigh wave.
+* Type: Character (length=1)
+
+### n_mode
+The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
+* Type: Integer
+
+
+
+
