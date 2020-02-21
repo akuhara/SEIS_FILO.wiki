@@ -45,6 +45,16 @@ The number of iterations in the burn-in period. The sampled model is not saved f
 The interation interval at whith the sampled model is saved. This is useful to avoid artificial correlation to the previous sample. 
 * Type: Integer
 
+### n_proc
+The number of processes. __NOTE:__ this parameter should be passed as command line arugment: `mpirun -np [n_proc] bin/joint_int joint_inv.in`, for example. DONOT put this parameter in any input files.
+
+### n_chain
+The number of MCMC chains per process.
+* Type: Integer
+
+### n_cool
+The number of MCMC chains 
+
 ### dev_z
 The standard deviation of random perturbation added to layer interfaces (km)
 * Type: Double precision
