@@ -32,6 +32,29 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
+## MCMC
+### n_iter
+The number of total iterations for the inversion, which includes the burn-in period.
+* Type: Integer
 
+### n_burn 
+The number of iterations in the burn-in period. The sampled model is not saved for this period to forget the initial state. 
+* Type: Integer
+
+### n_corr
+The interation interval at whith the sampled model is saved. This is useful to avoid artificial correlation to the previous sample. 
+* Type: Integer
+
+### dev_z
+The standard deviation of random perturbation added to layer interfaces (km)
+* Type: Double precision
+
+### dev_vp
+The standard deviation of random perturbation added to P-wave velocity (km/s)
+* Type: Double precision
+
+### dev_vs
+The standard deviation of random perturbation added to S-wave velocity (km/s)
+* Type: Double precision
 
 
