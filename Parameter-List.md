@@ -47,13 +47,19 @@ The interation interval at whith the sampled model is saved. This is useful to a
 
 ### n_proc
 The number of processes. __NOTE:__ this parameter should be passed as command line arugment: `mpirun -np [n_proc] bin/joint_int joint_inv.in`, for example. DONOT put this parameter in any input files.
+* Type: Integer
 
 ### n_chain
 The number of MCMC chains per process.
 * Type: Integer
 
 ### n_cool
-The number of MCMC chains 
+The number of non-tempered MCMC chains per process.
+* Type: Integer
+
+### temp_high
+The maximum temperature allowed for parallel tempering scheme. 
+* Type: Double precision  
 
 ### dev_z
 The standard deviation of random perturbation added to layer interfaces (km)
