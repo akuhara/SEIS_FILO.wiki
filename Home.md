@@ -18,7 +18,7 @@ This package includes:
 ## How to Use
 * __Inputs__ 
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
-    * Parameter file
+    * Parameter File(https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
         * recv_func_fwd.param
         * disper_fwd.param
         * joint_inv.param
