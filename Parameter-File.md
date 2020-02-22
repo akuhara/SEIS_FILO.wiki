@@ -50,9 +50,6 @@ n_chain = 20
 
 ## Required parameters for _joint_inv_
 
-*
-## Required parameters for _recv_func_fwd_
-
 * [n_iter](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_iter)
 * [n_burn](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_burn)
 * [n_corr](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_corr)
