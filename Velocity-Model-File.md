@@ -4,12 +4,12 @@ This file describes the velocity model that is passed to the forward computation
 
 ## Format
 * Line 1: the number of layer (including seawater and half-space).
-* Line 2 or later: Vp (km/s),  Vs (km/s), density (g/cm^3), thickness (km)
+* Line 2 and after: Vp (km/s),  Vs (km/s), density (g/cm^3), thickness (km)
 
 __NOTE__
 * For the ocean layer, set Vs to be lower than 0 (this is allowed only for the topmost layer).
 * The thickness of the bottom layer (half-space) is not used.
-* Comment out and empty line are not allowed for this file
+* Comment out and empty lines are not allowed for this file
 
 __EXAMPLE__
 ```
