@@ -202,6 +202,14 @@ The number of Vp bins to construct the posterior probability.
 The number of Vs bins to construct the posterior probability.
 * Type: Integer
 
+### disper_in
+The filename for observation summary file of dispersion curves.
+* Type: Character (length=200)
+
+### recv_func_in
+The filename for observation summary file of receiver functions.
+* Type: Character (length=200)
+
 ### i_seed1
 The number to initialize pseudo-random numbers. The Xorshift algorithm is used for the random number generation. 
 * Type: Integer
