@@ -94,6 +94,10 @@ The output SAC filename for _recv_func_fwd_.
 |`recv_func_fwd`|parameter file (`recv_func_fwd.param`)|
 |`joint_inv`|N/A|
 
+## vmod_in
+
+Input filename that contains a velocity model for the forward computation.
+* Type: Character (length=200)
 
 ## MCMC
 |Program|Where to specify|
