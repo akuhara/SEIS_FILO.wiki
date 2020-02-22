@@ -22,7 +22,7 @@ n_iter = 100000
 n_chain = 20
 ```
 
-## Required parameters for _disper_fwd_
+ ## Required parameters for _disper_fwd_
 
 * [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)
 * [fmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmax)
@@ -35,8 +35,18 @@ n_chain = 20
 * [vmod_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vmod_in)
 * [disper_out](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_out)
 
- 
+## Required parameters for _recv_func_fwd_
 
+* [n_smp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_smp)
+* [delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#delta)
+* [rayp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rayp)
+* [a_gauss](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#a_gauss)
+* [t_pre](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#t_pre)
+* [rf_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rf_phase)
+* [deconv_flag](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#deconv_flag)
+* [correct_amp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp)
+* [vmod_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vmod_in)
+* [recv_func_out](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#recv_func_out)
 
 
 
