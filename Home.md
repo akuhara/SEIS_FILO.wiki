@@ -21,6 +21,6 @@ This package includes:
     * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
     * Observation summary file
     * Observed data file
-    * Velocity model file
+    * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
 
     
