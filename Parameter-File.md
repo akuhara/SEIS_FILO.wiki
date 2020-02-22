@@ -22,7 +22,7 @@ n_iter = 100000
 n_chain = 20
 ```
 
-## Required parameters for disper_fwd
+## Required parameters for _disper_fwd_
 
 * [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)
 * [fmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmax)
