@@ -19,15 +19,8 @@ This package includes:
 * __Inputs__ 
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
     * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
-        * recv_func_fwd.param
-        * disper_fwd.param
-        * joint_inv.param
     * Observation summary file
-        * recv_func.obs
-        * disper.obs
     * Observed data file
-        * Receiver functions
-        * Dispersion curves
     * Velocity model file
 
     
