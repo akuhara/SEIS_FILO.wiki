@@ -3,10 +3,11 @@ __Before Use__
 * [Requirements](https://github.com/akuhara/SEIS_FILO/wiki/Requirements)
 * [Compile](https://github.com/akuhara/SEIS_FILO/wiki/Compile)
 * [Terms of Use](https://github.com/akuhara/SEIS_FILO/wiki/Terms-of-Use)
+
 ---
-__How to USE__
-_Input_
-* [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
-* [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
+__How to Use__
+* Inputs
+    * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
+    * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
 ---
  [__Back to Home__](https://github.com/akuhara/SEIS_FILO/wiki/Home)
