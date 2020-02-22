@@ -39,6 +39,10 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
+### disper_out
+The output filename for _disper_fwd_.
+* Type: Character (length=200)
+
 ## Receiver function
 |Program|Where to specify|
 |:---|:---|
@@ -77,6 +81,19 @@ Whether the forward computation accompanies deconvolution (T) or not (F). For de
 ### correct_amp
 Whether the observed receiver functions (input data) is corrected for the energy loss by the Gaussian low-pass filter.
 * Type: Logical (T or F)
+
+### recv_func_out
+The output SAC filename for _recv_func_fwd_.
+* Type: Character (length=200)
+
+## Forward computation
+
+|Program|Where to specify|
+|:---|:---|
+|`disper_fwd`|parameter file (`disper_fwd.param`)|
+|`recv_func_fwd`|parameter file (`recv_func_fwd.param`)|
+|`joint_inv`|N/A|
+
 
 ## MCMC
 |Program|Where to specify|
