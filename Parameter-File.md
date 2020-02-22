@@ -17,7 +17,7 @@ mpirun -np 20 joint_inv [path to parameter file]
 * Order insensitive
 * Empty lines are just ignored
 ```
-# Example
+# Snippet of the parameter file
 n_iter = 100000
 n_chain = 20
 ```
@@ -25,15 +25,15 @@ n_chain = 20
 ## Required parameters for disper_fwd
 
 * [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)
-* fmax
-* df
-* cmin
-* cmax
-* dc
-* disper_phase
-* n_mode
-* vmod_in
-* disper_out
+* [fmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmax)
+* [df](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#df)
+* [cmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmin)
+* [cmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmax)
+* [dc](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dc)
+* [disper_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_phase)
+* [n_mode](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_mode)
+* [vmod_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vmod_in)
+* [disper_out](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_out)
 
  
 
