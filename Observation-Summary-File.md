@@ -12,7 +12,7 @@ __Format__
     * Line i: observed data filename
     * Line ii: [disper_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_phase), [n_mode](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_mode)
     * Line iii: [nf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#nf), [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin), [df](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#df)
-    * Line iv: [nf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmin), [cmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmax), [cmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dc)
+    * Line iv: [cmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmin), [cmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmax), [dc](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dc)
 
  
 
