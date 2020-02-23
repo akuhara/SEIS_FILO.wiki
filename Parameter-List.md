@@ -203,11 +203,11 @@ The number of Vs bins to construct the posterior probability.
 * Type: Integer
 
 ### disper_in
-The filename for observation summary file of dispersion curves.
+The filename of observation summary file for dispersion curves.
 * Type: Character (length=200)
 
 ### recv_func_in
-The filename for observation summary file of receiver functions.
+The filename of observation summary file for receiver functions.
 * Type: Character (length=200)
 
 ### i_seed1
