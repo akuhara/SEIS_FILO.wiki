@@ -2,7 +2,7 @@
 
 The observation summary file passes information of observed data to the inversion program `joint_inv`. 
 
-## Surface wave dispersion curves 
+## Observation summary file for surface wave dispersion curves 
 
 __Format__
 * Comment out by # is acceptable
@@ -16,7 +16,7 @@ __Format__
 
  
 
-## Receiver functions
+## Observation summary file for receiver functions
 
 __Format__
 * Comment out by # is acceptable
