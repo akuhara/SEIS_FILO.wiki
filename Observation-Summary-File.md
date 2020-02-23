@@ -2,7 +2,7 @@
 
 The observation summary file passes information of observed data to the inversion program `joint_inv`. 
 
-## Surface wave dispersion curves
+## Surface wave dispersion curves 
 
 __Format__
 * Comment out by # is acceptable
@@ -16,6 +16,16 @@ __Format__
 
  
 
-
-
 ## Receiver functions
+
+__Format__
+* Comment out by # is acceptable
+* Empty lines are ignored.
+* Line 1: [n_rf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_rf) (The number of observed data files)
+* Line 2 and after: Subset for each observed file summary (must be repeated n_rf times)
+    * Line i: observed data filename
+    * Line ii: [a_gauss](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#a_gauss), [rayp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rayp), [delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#delta)
+    * Line iii: [rf_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rf_phase)
+    * Line iv: t_start (start time of analysis window), t_end (end time of the analysis window)
+    * Line v: sigma (uncertainties of observed RF, time-invariant)
+    * Line vi: [deconv_flag][delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#deconv_flag), [correct_amp][delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp)
