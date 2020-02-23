@@ -4,4 +4,6 @@
 
 __Format__
 * Each line contains phase velocity, phase velocity uncertainty, group velocity, and group velocity uncertainty of a certain frequency. 
-* Acsending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin).) 
+* Acsending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)).
+* Empty lines and comment out is not allowed. 
+* If the measurements is not available at a certain frequency, set negative values for the corresponding uncertainty. 
