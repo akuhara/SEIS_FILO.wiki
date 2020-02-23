@@ -19,7 +19,7 @@ This package includes:
 * __Inputs__ 
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
     * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
-    * Observation summary file
+    * [Observation Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Observation-Summary-File)
     * Observed data file
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
 
