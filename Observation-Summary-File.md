@@ -1,6 +1,6 @@
 # Observation Summary File
 
-The observation summary file passes information of observed data to the inversion program `joint_inv`. The file formats are different between surface wave dispersion curves and receiver functions. The file names can be arbitrary, which are to be specified in [the parameter file] (https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File) via the parameters [disper_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_in) and [recv_func_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#recv_func_in).
+The observation summary file passes information of observed data to the inversion program `joint_inv`. The file formats are different between surface wave dispersion curves and receiver functions. The file names can be arbitrary, which are to be specified in [the parameter file](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File) via the parameters [disper_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_in) and [recv_func_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#recv_func_in).
 
 ## Observation summary file for surface wave dispersion curves 
 
