@@ -28,4 +28,4 @@ __Format__
     * Line iii: [rf_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rf_phase)
     * Line iv: t_start (start time of analysis window), t_end (end time of the analysis window)
     * Line v: sigma (uncertainties of observed RF, time-invariant)
-    * Line vi: [deconv_flag][delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#deconv_flag), [correct_amp][delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp)
+    * Line vi: [deconv_flag](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#deconv_flag), [correct_amp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp)
