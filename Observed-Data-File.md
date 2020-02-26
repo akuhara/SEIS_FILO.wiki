@@ -14,3 +14,7 @@ __Format__
 * Acsending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)).
 * Empty lines and comment out is not allowed. 
 * If the measurements is not available at a certain frequency, set negative values for the corresponding uncertainty. 
+
+## Receiver functions
+
+* Use [SAC data file format](https://ds.iris.edu/files/sac-manual/manual/file_format.html). 
