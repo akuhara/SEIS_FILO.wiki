@@ -1,5 +1,7 @@
 # Observed Data File
 
+This page describes the formats of input files that contain observed data (surface wave dispersion curves and receiver functions) for the inversion analysis. Different formats are used for the two-type measurements. The filename should be passed to the program via the parameters [disper_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#diper_in) for the dispersion curves and [recv_func_in](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#recv_func_in) for receiver functions. 
+
 ## Surface wave dispersion curves
 
 __Format__
