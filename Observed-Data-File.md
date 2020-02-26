@@ -1,6 +1,6 @@
 # Observed Data File
 
-## Observed Data file for surface wave dispersion curves
+## Surface wave dispersion curves
 
 __Format__
 
