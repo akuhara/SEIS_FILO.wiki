@@ -3,6 +3,11 @@
 ## Observed Data file for surface wave dispersion curves
 
 __Format__
+
+|1st col.|2nd col.|3rd col.|4th col.|
+|:---|:---|:---|:---|
+|Phase velocity (km/s)|Phase velocity uncertainty (km/s)| Group velocity (km/s)|Group velocity uncertainty (km/s)|
+
 * Each line contains phase velocity, phase velocity uncertainty, group velocity, and group velocity uncertainty of a certain frequency. 
 * Acsending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)).
 * Empty lines and comment out is not allowed. 
