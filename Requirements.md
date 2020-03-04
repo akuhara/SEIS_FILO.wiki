@@ -9,5 +9,5 @@ The appropriate locations of the above libraries must be specified in `src/Makef
 
 * [Open MPI](https://www.open-mpi.org/)
 
-The MPI compiler must be linked to the GNU Fortran compiler (_i.e._, `gfortran`). The programs have been confirmed to work using the GNU Fortran compiler version 4.8.5. The old version may fail the compile because the codes include modern Fortran features.
+The MPI compiler must be linked to the GNU Fortran compiler (_i.e._, `gfortran`). The programs have been confirmed to work using the GNU Fortran compiler version 4.8.5. The older version may fail to compile the programs because the codes are witten with modern Fortran features.
 
