@@ -2,9 +2,9 @@
 __Seismological inversion tools for flat and isotropic layered structures in the ocean__
 
 This package includes:
-* __recv_func_fwd:__ Synthetic calculation code of receiver functions
-* __disper_fwd:__ Synthetic calculation code of surface wave dispersion curves
-* __joint_inv:__ Transdimensional joint inversion code of receiver functions and surface wave dispersion curves
+* __recv_func_fwd:__ Synthetic calculation of receiver functions
+* __disper_fwd:__ Synthetic calculation of surface wave dispersion curves
+* __joint_inv:__ Transdimensional joint inversion of receiver functions and surface wave dispersion curves
 
 
 ## Before Use
@@ -22,5 +22,8 @@ This package includes:
     * [Observation Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Observation-Summary-File)
     * [Observed Data File](https://github.com/akuhara/SEIS_FILO/wiki/Observed-Data-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
+* __Outputs__
+    * [Number of layer interfaces](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-layer-interfaces)
+
 
     
