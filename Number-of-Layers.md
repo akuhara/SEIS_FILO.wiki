@@ -6,6 +6,6 @@ __Format__:
 
 |1st column|2nd column|
 |:---|:---|
-|Number of layers|Probably| 
+|Number of layers|Probability| 
 
 
