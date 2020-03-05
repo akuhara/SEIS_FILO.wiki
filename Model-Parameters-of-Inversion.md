@@ -5,7 +5,7 @@ The joint inversion program, `joint_inv`,  evaluate the posterior probability di
 * Depth of each layer bottom (<img src="https://latex.codecogs.com/gif.latex?z_i,&space;i=1&space;\cdots&space;k" title="z_i, i=1 \cdots k" />)
 * S-wave velocity of each layer (<img src="https://latex.codecogs.com/gif.latex?\beta_i,&space;i=1&space;\cdots&space;k" title="\beta_i, i=1 \cdots k" />)    
 * P-wave velocity of each layer (optional; <img src="https://latex.codecogs.com/gif.latex?\alpha_i,&space;i=1&space;\cdots&space;k" title="\alpha_i, i=1 \cdots k" />)
-    * Note: The S-wave velocity of the bottom half-space is fixed at 
+
 
 ### Note 
 * The ocean and bottom half-space layers are not counted for <img src="https://latex.codecogs.com/gif.latex?k" title="k" />.
