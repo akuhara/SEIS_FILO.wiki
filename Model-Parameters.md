@@ -1,4 +1,4 @@
-# Model Parameters of Inversion
+# Model Parameters
 The joint inversion program, `joint_inv`,  evaluate the posterior probability distributions of model paramters. The model parameters are:
  
 * Number of layers (<img src="https://latex.codecogs.com/gif.latex?k" title="k" />)
