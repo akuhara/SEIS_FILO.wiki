@@ -13,8 +13,7 @@ This package includes:
 * [Compile](https://github.com/akuhara/SEIS_FILO/wiki/Compile)
 * [Terms of Use](https://github.com/akuhara/SEIS_FILO/wiki/Terms-of-Use)
 
-## Inversion
-* [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model Parameters)
+
 
 
 ## How to Use
@@ -27,5 +26,5 @@ This package includes:
 * __Outputs__
     * [Number of Layer Interfaces](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layer-Interfaces)
 
-
-    
+## Inversion
+* [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
