@@ -14,4 +14,5 @@ __How to Use__
 ---
 __Inversion__
     * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
- [__Back to Home__](https://github.com/akuhara/SEIS_FILO/wiki/Home)
+
+[__Back to Home__](https://github.com/akuhara/SEIS_FILO/wiki/Home)
