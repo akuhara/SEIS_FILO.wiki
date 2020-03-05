@@ -11,8 +11,10 @@ __How to Use__
     * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
     * [Observation Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Observation-Summary-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
+
 ---
 __Inversion__
     * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
 
+---
 [__Back to Home__](https://github.com/akuhara/SEIS_FILO/wiki/Home)
