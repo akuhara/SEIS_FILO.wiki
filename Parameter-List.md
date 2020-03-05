@@ -178,6 +178,26 @@ The minimum Vs (km/s)
 The maximum Vs (km/s)
 * Type: Double precision
 
+### vp_ocean
+Vp of the ocean layer (km/s). The default value is 1.5 km/s.
+* Type: Double precision
+
+### rho_ocean
+The density of the ocean layer (g/cm^3). The default value is 1.0 g/cm^3.
+* Type: Double precision
+
+### vp_bottom
+Vp of the bottom half-space layer (km/s). The default value is 8.1 km/s. Set this parameter to be negative (and solve_vp to be .true.) if you want to solve for the Vp of this layer.
+* Type: Double precision
+
+### vs_bottom
+Vs of the bottom half-space layer (km/s). The default value is 4.6 km/s. Set this parameter to be negative if you want to solve for the Vs of this layer.
+* Type: Double precision
+
+### rho_bottom
+The density of the bottom half-space layer (km/s). The default value is 4.6 km/s. If a negative value is given to this parameter, the density of the bottom layer is determined empirically from its Vp.   
+* Type: Double precision
+
 ### dev_z
 The standard deviation of random perturbation added to layer interfaces (km)
 * Type: Double precision
