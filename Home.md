@@ -13,6 +13,8 @@ This package includes:
 * [Compile](https://github.com/akuhara/SEIS_FILO/wiki/Compile)
 * [Terms of Use](https://github.com/akuhara/SEIS_FILO/wiki/Terms-of-Use)
 
+## Inversion
+* [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model Parameters)
 
 
 ## How to Use
