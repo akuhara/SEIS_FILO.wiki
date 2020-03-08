@@ -24,7 +24,7 @@ This package includes:
     * [Observed Data File](https://github.com/akuhara/SEIS_FILO/wiki/Observed-Data-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
 * __Outputs__
-    * [Number of Layer Interfaces](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layer-Interfaces)
+    * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
 
 ## Inversion
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
