@@ -20,6 +20,9 @@ mpirun -np 20 joint_inv [path to parameter file]
 # Snippet of the parameter file
 n_iter = 100000
 n_chain = 20
+# The following lines give the same results.
+n_burn = 50000
+n_ bu rn= 500 0 0
 ```
 
  ## Required parameters for _disper_fwd_
