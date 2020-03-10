@@ -26,5 +26,8 @@ This package includes:
 * __Outputs__
     * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
 
+## Forward calculation
+* [Receiver Functions]
+
 ## Inversion
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
