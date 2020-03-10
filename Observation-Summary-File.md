@@ -13,6 +13,7 @@ __Format__
     * Line ii: [disper_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_phase), [n_mode](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_mode)
     * Line iii: [nf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#nf), [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin), [df](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#df)
     * Line iv: [cmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmin), [cmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmax), [dc](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dc)
+* The example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joint_inv/disper.in).
 
  
 
@@ -29,3 +30,4 @@ __Format__
     * Line iv: t_start (start time of analysis window), t_end (end time of the analysis window)
     * Line v: sigma (uncertainties of observed RF, time-invariant)
     * Line vi: [deconv_flag](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#deconv_flag), [correct_amp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp)
+* The example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joint_inv/recv_func.in).
