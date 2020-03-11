@@ -15,7 +15,16 @@ No deconvolution is carried out. Synthetic radial component seismograms are dire
 ## Filtering
 A Gaussian low-pass filter is applied to the deconvolved seismograms: 
 
-![codecogseqn](https://user-images.githubusercontent.com/31914302/53931636-677f7d00-40d9-11e9-8325-de8240db9c02.gif)
+![codecogseqn](https://user-images.githubusercontent.com/31914302/53931636-677f7d00-40d9-11e9-8325-de8240db9c02.gif),
 
 where _a_ is a tuning parameter, which is to be specified as the parameter [a_gauss](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#a_gauss).
-  
+
+## Amplitude normalization
+We have two options for normalization:
+
+### With amplitude correction ([correct_amp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp) = T)
+The output is normalized such that the vertical component of the direct P arrival (or the horizontal component of the direct S arrival for S receiver functions) shows unit amplitude after the filtering.    
+
+### Without amplitude correction ([correct_amp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp) = F)
+
+Receiver functions are calculated without normalization. If this option is chosen, the amplitude varies in accordance with the filter parameter.   
