@@ -9,7 +9,7 @@ This file describes the velocity model that is passed to the forward computation
 __NOTE__
 * For the ocean layer, set Vs to be lower than 0 (this is allowed only for the topmost layer).
 * The thickness of the bottom layer (half-space) is not used.
-* Comment out and empty lines are not allowed for this file
+
 
 __EXAMPLE__
 ```
