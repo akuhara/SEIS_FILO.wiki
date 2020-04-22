@@ -8,12 +8,9 @@ __Format__
 
 |1st col.|2nd col.|3rd col.|4th col.|
 |:---|:---|:---|:---|
-|Phase velocity (km/s)|Phase velocity uncertainty (km/s)| Group velocity (km/s)|Group velocity uncertainty (km/s)|
+|Phase velocity (km/s)|Data availability (T or F)| Group velocity (km/s)|Data availability (T or F)|
 
-* Each line contains phase velocity, phase velocity uncertainty, group velocity, and group velocity uncertainty of a certain frequency. 
-* Acsending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)).
-* Empty lines and comment out is not allowed. 
-* If the measurements is not available at a certain frequency, set negative values for the corresponding uncertainty. 
+* Ascending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)).
 
 ## Receiver functions
 
