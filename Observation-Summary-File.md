@@ -13,6 +13,8 @@ __Format__
     * Line ii: [disper_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_phase), [n_mode](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_mode)
     * Line iii: [nf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#nf), [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin), [df](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#df)
     * Line iv: [cmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmin), [cmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmax), [dc](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dc)
+    * Line v: sig_c_min, sig_c_max, dev_sig_c
+    * Line vi: sig_u_min, sig_u_max, dev_sig_u
 * The example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joint_inv/disper.in).
 
  
