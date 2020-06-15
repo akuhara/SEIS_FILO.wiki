@@ -19,7 +19,7 @@ __Format__
 
  
 
-## Feceiver functions
+## Receiver functions
 
 __Format__
 * Comment out by # is acceptable
