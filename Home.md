@@ -31,3 +31,6 @@ This package includes:
 
 ## Inversion
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
+
+## Miscellaneous
+* [Receiver Function Amplitude](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude)
