@@ -113,6 +113,19 @@ See [here](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude
 The output SAC filename for _recv_func_fwd_.
 * Type: Character (length=200)
 
+### sig_rf_min
+The minimum standard deviation for data noise for receiver function amplitude. Only used for inversion.
+* Type: Double precision
+
+### sig_rf_max
+The maximum standard deviation for data noise for receiver function amplitude. Only used for inversion.
+* Type: Double precision
+
+### dev_sig_rf
+The standard deviation of random perturbation added to the standard deviation for receiver function amplitude. Only used for inversion.
+* Type: Double precision
+
+
 ## Forward computation
 
 |Program|Where to specify|
