@@ -30,6 +30,6 @@ __Format__
     * Line ii: [a_gauss](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#a_gauss), [rayp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rayp), [delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#delta)
     * Line iii: [rf_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rf_phase)
     * Line iv: t_start (start time of analysis window), t_end (end time of the analysis window)
-    * Line v: sigma_min, sigma_max, dev_sigma 
+    * Line v: sig_rf_min, sig_rf_max, dev_sig_rf 
     * Line vi: [deconv_flag](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#deconv_flag), [correct_amp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#correct_amp)
 * The example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joint_inv/recv_func.in).
