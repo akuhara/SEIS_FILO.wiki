@@ -82,6 +82,7 @@ Whether the forward computation accompanies deconvolution (T) or not (F). For de
 
 ### correct_amp
 Whether the observed receiver functions (input data) is corrected for the energy loss by the Gaussian low-pass filter.
+See [here](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude) for more details.
 * Type: Logical (T or F)
 
 ### recv_func_out
