@@ -16,5 +16,8 @@ __How to Use__
 __Inversion__
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
 
+__Miscellaneous__
+* [Receiver Function Amplitude](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude)
+
 ---
 [__Back to Home__](https://github.com/akuhara/SEIS_FILO/wiki/Home)
