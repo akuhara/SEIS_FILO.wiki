@@ -41,6 +41,30 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
+### sig_c_min
+The minimum standard deviation for data noise in phase velocity (km/s). Only used for inversion.
+* Type: Double precision
+
+### sig_c_max
+The maximum standard deviation for data noise in phase velocity (km/s). Only used for inversion.
+* Type: Double precision
+
+### dev_sig_c
+The standard deviation of random perturbation added to the standard deviation for data noise of phase velocity (km/s). Only used for inversion.
+* Type: Double precision
+
+### sig_u_min
+The minimum standard deviation for data noise in group velocity (km/s). Only used for inversion.
+* Type: Double precision
+
+### sig_u_max
+The maximum standard deviation for data noise in group velocity (km/s). Only used for inversion.
+* Type: Double precision
+
+### dev_sig_u
+The standard deviation of random perturbation added to the standard deviation for data noise of group velocity (km/s). Only used for inversion.
+* Type: Double precision
+
 ### disper_out
 The output filename for _disper_fwd_.
 * Type: Character (length=200)
