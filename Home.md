@@ -25,9 +25,10 @@ This package includes:
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File) (_disper_fwd_ & _recv_func_fwd_)
 * __Outputs__
     * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
+    * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
 
 ## Forward calculation
-* [Receiver Functions]
+* [Receiver Function]
 
 ## Inversion
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
