@@ -26,6 +26,7 @@ This package includes:
 * __Outputs__
     * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
+    * [Synthetic Receiver Function] (https://github.com/akuhara/SEIS_FILO/wiki/Synthetic-Receiver-Function)
 
 ## Forward calculation
 * [Receiver Function]
