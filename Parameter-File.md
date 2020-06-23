@@ -1,5 +1,3 @@
-# Parameter File
-
 All programs in the SEIS_FILO package reads parameters from an ASCII format file. Parameter names used by these programs are common and can be checked in [the parameter list here](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List). The file name must be passed to the programs as the first command-line argument.  
 
 __EXAMPLE__
