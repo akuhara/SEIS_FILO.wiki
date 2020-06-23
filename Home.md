@@ -24,10 +24,10 @@ This package includes:
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File) (_disper_fwd_ & _recv_func_fwd_)
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
 * __Outputs__
-    * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
-    * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
-    * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
-    * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
+    * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers) (_joint_inv_)
+    * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile) (_joint_inv_)
+    * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble) (_joint_inv_)
+    * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble) (_joint_inv_)
 
 ## Forward calculation
 * [Receiver Function]
