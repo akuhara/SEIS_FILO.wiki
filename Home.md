@@ -27,6 +27,7 @@ This package includes:
     * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
     * [Synthetic Receiver Function](https://github.com/akuhara/SEIS_FILO/wiki/Synthetic-Receiver-Function)
+    * [Synthetic Dispersion Curve](https://github.com/akuhara/SEIS_FILO/wiki/Synthetic-Dispersion-Curve)
 
 ## Forward calculation
 * [Receiver Function]
