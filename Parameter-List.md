@@ -2,11 +2,6 @@ The descriptions of parameters read by the SEIS_FILO's programs are given here. 
 
  ## Surface wave 
 
-|Program|Where to specify|
-|:---|:---|
-|`disper_fwd`|parameter file (`disper_fwd.param`)|
-|`recv_func_fwd`|N/A|
-|`joint_inv`|observation summary file (`disper.obs`)|
 ### fmin
 The minimum frequency of a dispersion curve (Hz).
 * Type: Double precision
@@ -68,12 +63,6 @@ The output filename for _disper_fwd_.
 * Type: Character (length=200)
 
 ## Receiver function
-|Program|Where to specify|
-|:---|:---|
-|`disper_fwd`|N/A|
-|`recv_func_fwd`|parameter file (`recv_func_fwd.param`)|
-|`joint_inv`|observation summary file (`recv_func.obs`)|
-
 ### n_smp
 The number of elements in receiver functions.
 * Type: Integer
@@ -138,11 +127,6 @@ Input filename that contains a velocity model for the forward computation.
 * Type: Character (length=200)
 
 ## MCMC
-|Program|Where to specify|
-|:---|:---|
-|`disper_fwd`|N/A|
-|`recv_func_fwd`|N/A|
-|`joint_inv`|parameter file (`joint_inv.param`)|
 
 ### n_iter
 The number of total iterations for the inversion, which includes the burn-in period.
@@ -173,11 +157,11 @@ The maximum temperature allowed for parallel tempering scheme.
 * Type: Double precision
 
 ### is_ocean
-Whether the velocity strucure has the sea (T) or not(F).
+Whether the velocity structure has the sea (T) or not(F).
 * Type: Logical (T or F)
 
 ### ocean_thick
-Thickness of the ocean layer (km)
+The thickness of the ocean layer (km)
 * Type: Double precision 
 
 ### k_min
@@ -265,7 +249,7 @@ The filename of observation summary file for dispersion curves.
 * Type: Character (length=200)
 
 ### recv_func_in
-The filename of observation summary file for receiver functions.
+The filename of the observation summary file for receiver functions.
 * Type: Character (length=200)
 
 ### i_seed1
