@@ -8,15 +8,7 @@ This file describes the velocity model that is passed to the forward computation
 __NOTE__
 * For the ocean layer, set Vs to be lower than 0 (this is allowed only for the topmost layer).
 * The thickness of the bottom layer (half-space) is not used.
-
-
-__EXAMPLE__
-```
-3
-1.5 -1.0 1.0 2.0
-5.0 2.4 2.8 7.0
-8.1 4.6 3.3 999.0
-```
+* Example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/vmod/vmod.in).
 
 
   
