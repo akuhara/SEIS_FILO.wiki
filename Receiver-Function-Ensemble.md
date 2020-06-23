@@ -1,5 +1,3 @@
-# Synthetic Receiver Function
-
 __Filename__: syn_rf*xxx*.ppd (*xxx* is a three-digit number that represents data ID) 
 
 __Format__:
