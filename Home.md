@@ -19,10 +19,10 @@ This package includes:
 ## How to Use
 * __Inputs__ 
     * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File) (_all_)
-        * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
     * [Observation Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Observation-Summary-File) (_joint_inv_)
     * [Observed Data File](https://github.com/akuhara/SEIS_FILO/wiki/Observed-Data-File) (_joint_inv_) 
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File) (_disper_fwd_ & _recv_func_fwd_)
+    * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
 * __Outputs__
     * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
