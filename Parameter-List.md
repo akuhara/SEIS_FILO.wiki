@@ -1,5 +1,3 @@
-# Parameter List
-
 The descriptions of parameters read by the SEIS_FILO's programs are given here. These parameters are supposed to be specified in the appropriate input files, which are different by programs and parameters. 
 
  ## Surface wave 
