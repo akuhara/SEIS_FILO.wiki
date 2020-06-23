@@ -17,6 +17,9 @@ __How to Use__
     * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
     * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
 ---
+
+__Forward Calculation__
+* [Receiver Function](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function)
 __Inversion__
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
 
