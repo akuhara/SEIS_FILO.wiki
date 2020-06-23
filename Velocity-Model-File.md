@@ -1,9 +1,8 @@
-# Velocity Model File
 
 This file describes the velocity model that is passed to the forward computation programs (i.e., `disper_fwd` and `recv_func_fwd`).
 
 ## Format
-* Line 1: the number of layer (including seawater and half-space).
+* Line 1: the number of layers (including seawater and half-space).
 * Line 2 and after: Vp (km/s),  Vs (km/s), density (g/cm^3), thickness (km)
 
 __NOTE__
