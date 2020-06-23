@@ -7,10 +7,10 @@ __Before Use__
 ---
 __How to Use__
 * Inputs
-    * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File)
-        * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
+    * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File) 
     * [Observation Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Observation-Summary-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
+    * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
 
 ---
 __Inversion__
