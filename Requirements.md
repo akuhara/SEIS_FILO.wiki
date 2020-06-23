@@ -1,5 +1,3 @@
-# Requirements
-
 The following libraries must be installed. 
 
 * [FFTW library](http://fftw.org/)
