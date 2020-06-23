@@ -113,13 +113,7 @@ The standard deviation of random perturbation added to the standard deviation fo
 * Type: Double precision
 
 
-## Forward computation
-
-|Program|Where to specify|
-|:---|:---|
-|`disper_fwd`|parameter file (`disper_fwd.param`)|
-|`recv_func_fwd`|parameter file (`recv_func_fwd.param`)|
-|`joint_inv`|N/A|
+## Velocity model
 
 ## vmod_in
 
