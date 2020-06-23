@@ -26,8 +26,8 @@ This package includes:
 * __Outputs__
     * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
-    * [Synthetic Receiver Function](https://github.com/akuhara/SEIS_FILO/wiki/Synthetic-Receiver-Function)
-    * [Synthetic Dispersion Curve](https://github.com/akuhara/SEIS_FILO/wiki/Synthetic-Dispersion-Curve)
+    * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
+    * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
 
 ## Forward calculation
 * [Receiver Function]
