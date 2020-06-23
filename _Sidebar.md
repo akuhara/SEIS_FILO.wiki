@@ -11,7 +11,9 @@ __How to Use__
     * [Observation Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Observation-Summary-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
-
+* Outputs
+    * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
+    * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
 ---
 __Inversion__
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
