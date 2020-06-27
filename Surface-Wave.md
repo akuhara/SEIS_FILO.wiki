@@ -1,5 +1,5 @@
-Surface wave dispersion curves are calculated by the method of Saito and Kabasawa (1993), an improved version of the Thomson-Haskell matrix method. As is the case for other methods, it searches dispersion relation in the frequency-phase velocity space by looking for zeros in characteristic function. The SEIS_FILO programs involve several parameters that control the search process. 
+Surface wave dispersion curves are calculated by the method of Saito and Kabasawa (1993), an improved version of the Thomson-Haskell matrix method. As is the case for other methods, it searches dispersion relation in the frequency (f)-phase velocity (c) domain by looking for zeros in a characteristic function. The SEIS_FILO programs involve several parameters that control the search process. 
 
 ## Root search process
-The search begins with the evaluation of the characteristic function at (c, f) = (c_min, f_min). 
+The search begins with the evaluation of the characteristic function at (f, c) = (f_min, c_min). This evaluation proceeds with increasing c by dc until we obtain n_modeth zero crossing.  
 
