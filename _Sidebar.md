@@ -20,6 +20,7 @@ __How to Use__
 
 __Forward Calculation__
 * [Receiver Function](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function)
+* [Surface Wave](https://github.com/akuhara/SEIS_FILO/wiki/Surface-Wave) 
 
 __Inversion__
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
