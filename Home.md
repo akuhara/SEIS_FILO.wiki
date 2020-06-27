@@ -30,7 +30,8 @@ This package includes:
     * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble) (_joint_inv_)
 
 ## Forward calculation
-* [Receiver Function](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function)
+* [Receiver Function](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function) 
+* [Surface Wave](https://github.com/akuhara/SEIS_FILO/wiki/Surface-Wave) 
 
 ## Inversion
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
