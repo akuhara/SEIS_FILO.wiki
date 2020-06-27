@@ -24,6 +24,7 @@ __Forward Calculation__
 
 __Inversion__
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
+* [Prior Probability](https://github.com/akuhara/SEIS_FILO/wiki/Prior-Probability)
 
 __Miscellaneous__
 * [Receiver Function Amplitude](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude)
