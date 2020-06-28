@@ -29,6 +29,6 @@ __Inversion__
 
 __Miscellaneous__
 * [Receiver Function Amplitude](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude)
-
+* [Verification](https://github.com/akuhara/SEIS_FILO/wiki/Verification) 
 ---
 [__Back to Home__](https://github.com/akuhara/SEIS_FILO/wiki/Home)
