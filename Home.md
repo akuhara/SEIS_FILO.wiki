@@ -40,3 +40,4 @@ This package includes:
 
 ## Miscellaneous
 * [Receiver Function Amplitude](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude)
+* [Verification](https://github.com/akuhara/SEIS_FILO/wiki/Verification) 
