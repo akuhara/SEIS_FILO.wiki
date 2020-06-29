@@ -36,6 +36,7 @@ This package includes:
 ## Inversion
 * [Model Parameters](https://github.com/akuhara/SEIS_FILO/wiki/Model-Parameters)
 * [Prior Probability](https://github.com/akuhara/SEIS_FILO/wiki/Prior-Probability)
+* [Model Proposal](https://github.com/akuhara/SEIS_FILO/wiki/Model-Proposal)
 * [Parallel Tempering](https://github.com/akuhara/SEIS_FILO/wiki/Parallel-Tempering)
 
 ## Miscellaneous
