@@ -8,7 +8,7 @@ At each iteration, a trial model is proposed by perturbing the current model. On
 
 ## Tuning parameters
 
-The amount of the perturbations is adjustable via tuning parameters, except for the birth and death proposals. 
+The amount of perturbation can be adjusted via tuning parameters, with the exception of birth and death proposals. The higher the amount of these parameters, the more often a large perturbation amount is proposed. 
 
 |Proposal type|Tuning parameter|
 |:---|:---|
@@ -16,3 +16,7 @@ The amount of the perturbations is adjustable via tuning parameters, except for 
 |Vs prlposal|[dev_vs](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dev_vs)|
 |Vp prlposal|[dev_vp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dev_vp)| 
 |Sigma prlposal|[dev_sig_rf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dev_sig_rf), [dev_sig_c](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dev_sig_c), [dev_sig_u](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dev_sig_u)|
+
+## On birth proposal
+
+In the birth proposal, the algorithm first selects the depth at which the new interface will be created, and then assigns velocity to the layer. Note that both depth and velocity are randomly extracted from the corresponding prior probabilities.
