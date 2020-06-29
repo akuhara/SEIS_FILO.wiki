@@ -43,7 +43,7 @@ The maximum standard deviation for data noise in phase velocity (km/s). Only use
 * Type: Double precision
 
 ### dev_sig_c
-The standard deviation of random perturbation added to the standard deviation for data noise of phase velocity (km/s). Only used for inversion.
+The standard deviation of random perturbation amount added to the standard deviation of phase velocity noise (km/s). Only used for inversion.
 * Type: Double precision
 
 ### sig_u_min
@@ -55,7 +55,7 @@ The maximum standard deviation for data noise in group velocity (km/s). Only use
 * Type: Double precision
 
 ### dev_sig_u
-The standard deviation of random perturbation added to the standard deviation for data noise of group velocity (km/s). Only used for inversion.
+The standard deviation of random perturbation amount added to the standard deviation of group velocity noise (km/s). Only used for inversion.
 * Type: Double precision
 
 ### disper_out
@@ -109,7 +109,7 @@ The maximum standard deviation for data noise for receiver function amplitude. O
 * Type: Double precision
 
 ### dev_sig_rf
-The standard deviation of random perturbation added to the standard deviation for receiver function amplitude. Only used for inversion.
+The standard deviation of random perturbation amount added to the standard deviation of receiver function noise. Only used for inversion.
 * Type: Double precision
 
 
