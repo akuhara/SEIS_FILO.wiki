@@ -6,9 +6,9 @@ The data summary file passes the summary of input data to the inversion program 
 __Format__
 * Comment out by # is acceptable
 * Empty lines are ignored.
-* Line 1: [n_disp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_disp) (The number of observed data files)
+* Line 1: [n_disp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_disp) (The number of data files)
 * Line 2 and after: Subset for each observed file summary (must be repeated n_disp times)
-    * Line i: observed data filename
+    * Line i: data file name
     * Line ii: [disper_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_phase), [n_mode](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_mode)
     * Line iii: [nf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#nf), [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin), [df](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#df)
     * Line iv: [cmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmin), [cmax](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#cmax), [dc](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dc)
@@ -23,9 +23,9 @@ __Format__
 __Format__
 * Comment out by # is acceptable
 * Empty lines are ignored.
-* Line 1: [n_rf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_rf) (The number of observed data files)
+* Line 1: [n_rf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_rf) (The number of data files)
 * Line 2 and after: Subset for each observed file summary (must be repeated n_rf times)
-    * Line i: observed data filename
+    * Line i: data file name
     * Line ii: [a_gauss](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#a_gauss), [rayp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rayp), [delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#delta)
     * Line iii: [rf_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rf_phase)
     * Line iv: t_start (start time of analysis window), t_end (end time of the analysis window)
