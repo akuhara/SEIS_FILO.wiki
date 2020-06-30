@@ -1,4 +1,3 @@
-This page describes the formats of input files that contain input data (surface wave dispersion curves and receiver functions) for the inversion analysis. 
 
 ## Surface wave dispersion curves
 
