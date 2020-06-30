@@ -18,7 +18,7 @@ This package includes:
 
 ## How to Use
 * __Inputs__ 
-    * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File) (_all_)
+    * [Main Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Main-Parameter-File) (_all_)
     * [Data Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File) (_joint_inv_)
     * [Data File](https://github.com/akuhara/SEIS_FILO/wiki/Data-File) (_joint_inv_) 
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File) (_disper_fwd_ & _recv_func_fwd_)
