@@ -7,7 +7,7 @@ __Format__
 * Comment out by # is acceptable
 * Empty lines are ignored.
 * Line 1: [n_disp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_disp) (The number of data files)
-* Line 2 and after: Subset for each observed file summary (must be repeated n_disp times)
+* Line 2 and after: Summary of each data file (must be repeated n_disp times)
     * Line i: data file name
     * Line ii: [disper_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#disper_phase), [n_mode](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_mode)
     * Line iii: [nf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#nf), [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin), [df](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#df)
@@ -24,7 +24,7 @@ __Format__
 * Comment out by # is acceptable
 * Empty lines are ignored.
 * Line 1: [n_rf](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#n_rf) (The number of data files)
-* Line 2 and after: Subset for each observed file summary (must be repeated n_rf times)
+* Line 2 and after: Summary of each data file (must be repeated n_rf times)
     * Line i: data file name
     * Line ii: [a_gauss](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#a_gauss), [rayp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rayp), [delta](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#delta)
     * Line iii: [rf_phase](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#rf_phase)
