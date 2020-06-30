@@ -7,7 +7,7 @@ __Before Use__
 ---
 __How to Use__
 * Inputs
-    * [Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-File) 
+    * [Main Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Main-Parameter-File) 
     * [Data Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File)
     * [Data File](https://github.com/akuhara/SEIS_FILO/wiki/Data-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
