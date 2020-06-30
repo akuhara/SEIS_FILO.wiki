@@ -1,4 +1,4 @@
-All programs in the SEIS_FILO package reads parameters from an ASCII format file. Parameter names used by these programs are common and can be checked in [the parameter list here](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List). The file name must be passed to the programs as the first command-line argument.  
+The main parameter file contains user's choice on tuning parameters. This file is mandatory and should be passed to SEIS_FILO's programs as the first command-line argument. See [parameter list](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List) for descriptions of each parameter.  
 
 __EXAMPLE__
 
