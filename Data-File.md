@@ -1,6 +1,4 @@
-# Observed Data File
-
-This page describes the formats of input files that contain observed data (surface wave dispersion curves and receiver functions) for the inversion analysis. Different formats are used for the two-type measurements. 
+This page describes the formats of input files that contain input data (surface wave dispersion curves and receiver functions) for the inversion analysis. Different formats are used for the two-type measurements. 
 
 ## Surface wave dispersion curves
 
