@@ -1,4 +1,5 @@
-The data file contains the input data for inversion. Two different formats are used for the surface wave dispersion curve and the receiver function. The file name and detailed information about the data should appear in the [data summary files](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File). 
+The data file contains the input data for inversion. Two different formats are used for surface wave dispersion curves and receiver functions. The file name and detailed information about the data should appear in the [data summary files](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File). 
+
 ## Surface wave dispersion curves
 
 __Format__
