@@ -7,13 +7,14 @@ __Before Use__
 ---
 __How to Use__
 * Inputs
+    * [Overview of Input Files](https://github.com/akuhara/SEIS_FILO/wiki/Overview-of-Input-Files)
     * [Main Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Main-Parameter-File) 
     * [Data Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File)
     * [Data File](https://github.com/akuhara/SEIS_FILO/wiki/Data-File)
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
 * Outputs
-    * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
+    * [Numb(https://github.com/akuhara/SEIS_FILO/wiki/Overview-of-Input-Fileser of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
     * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
     * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
