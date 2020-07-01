@@ -18,7 +18,7 @@ This package includes:
 
 ## How to Use
 * __Inputs__ 
-    * [Overview of Input Files(https://github.com/akuhara/SEIS_FILO/wiki/Overview-of-Input-Files)
+    * [Overview of Input Files](https://github.com/akuhara/SEIS_FILO/wiki/Overview-of-Input-Files)
     * [Main Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Main-Parameter-File) (_all_)
     * [Data Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File) (_joint_inv_)
     * [Data File](https://github.com/akuhara/SEIS_FILO/wiki/Data-File) (_joint_inv_) 
