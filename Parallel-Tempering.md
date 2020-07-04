@@ -7,7 +7,7 @@ The performance of the parallel tempering depends on the number of MCMC chains a
 
 * The number of chains is set to n_proc × n_chains, where n_proc is the number of processes for parallel computing and n_chains is the number of MCMC chains per process.
 * Out of n_proc × n_chains chains, n_proc × n_cool chains are given unit temperature (i.e., non-tempered). 
-* Temperatures of the other chains are randomly distributed in logarithmic scale between 1 and temp_high, with the temperature of one chain fixed at temp_high. 
+* Temperatures of the other chains are randomly distributed in logarithmic scale between 1 and temp_high, while the temperature of one chain is fixed at temp_high. 
 
  
 
