@@ -14,7 +14,7 @@ __How to Use__
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File)
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
 * Outputs
-    * [Numb(https://github.com/akuhara/SEIS_FILO/wiki/Overview-of-Input-Fileser of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
+    * [Number of Layers](https://github.com/akuhara/SEIS_FILO/wiki/Number-of-Layers)
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
     * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
     * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
