@@ -1,0 +1,1 @@
+The SEIS_FILO package contains python codes for a easy visualization of inversion results. Two types of  
