@@ -13,6 +13,8 @@ where data ID is a integer automatically assigned for each input [data file](htt
 
 ## Output
 
+The output filename is `recv_funcxx.png` for `plot_recv_func.py` and `disperxx.png` for `plot_disper.py`, where xx is the data ID to be plotted. An example of output figure is shown below. 
+
 ![output png file](https://github.com/akuhara/SEIS_FILO/blob/master/img/disper01.png)
 
 
