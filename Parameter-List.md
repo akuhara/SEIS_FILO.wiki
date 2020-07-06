@@ -34,6 +34,10 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
 * Type: Integer
 
+### n_disp
+The number of [data files](https://github.com/akuhara/SEIS_FILO/wiki/Data-File) for dispersion data. Only used for inversion. Need to specify in the first line of the [data summary file](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File). 
+* Type: Integer
+
 ### sig_c_min
 The minimum standard deviation for data noise in phase velocity (km/s). Only used for inversion.
 * Type: Double precision
@@ -99,6 +103,10 @@ See [here](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Amplitude
 ### recv_func_out
 The output SAC filename for _recv_func_fwd_.
 * Type: Character (length=200)
+
+### n_rf
+The number of [data files](https://github.com/akuhara/SEIS_FILO/wiki/Data-File) for receiver function data. Only used for inversion. Need to specify in the first line of the [data summary file](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File). 
+* Type: Integer
 
 ### sig_rf_min
 The minimum standard deviation for data noise for receiver function amplitude. Only used for inversion.
