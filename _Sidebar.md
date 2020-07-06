@@ -18,6 +18,7 @@ __How to Use__
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile)
     * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble)
     * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble)
+* [Plot Utilities](https://github.com/akuhara/SEIS_FILO/wiki/Plot-Utilities) 
 ---
 
 __Forward Calculation__
