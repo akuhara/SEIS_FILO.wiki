@@ -1,4 +1,3 @@
-# Number of Layers
 
 __Filename__: n_layers.ppd
 
