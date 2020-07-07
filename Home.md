@@ -29,7 +29,7 @@ This package includes:
     * [Velocity Profile](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Profile) (_joint_inv_)
     * [Receiver Function Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Receiver-Function-Ensemble) (_joint_inv_)
     * [Dispersion Curve Ensemble](https://github.com/akuhara/SEIS_FILO/wiki/Dispersion-Curve-Ensemble) (_joint_inv_)
-    * [Standard deviation of noise](https://github.com/akuhara/SEIS_FILO/wiki/Standard-Deviation-Of-Noise)
+    * [Standard deviation of noise](https://github.com/akuhara/SEIS_FILO/wiki/Standard-Deviation-Of-Noise) (_joint_inv_)
 * [Plot Utilities](https://github.com/akuhara/SEIS_FILO/wiki/Plot-Utilities) (_joint_inv_)
 
 ## Forward calculation
