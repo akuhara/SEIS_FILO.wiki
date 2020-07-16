@@ -222,6 +222,15 @@ Vs of the bottom half-space layer (km/s). The default value is 4.6 km/s. Set thi
 The density of the bottom half-space layer (km/s). The default value is 4.6 km/s. If a negative value is given to this parameter, the density of the bottom layer is determined empirically from its Vp.   
 * Type: Double precision
 
+### solve_anomaly
+If this parameter is set to ".true." (or "T"), velocity anomalies are solved for instead of the absolute  values. These anomalies are defined relative to a reference velocity model given by users. 
+* Type: Logical
+
+### ref_vmod_in
+A filename that contains a reference veloxity model. This parameter is valid only if [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) 
+is true. 
+
+
 ### dev_z
 The standard deviation of random perturbation added to layer interfaces (km)
 * Type: Double precision
