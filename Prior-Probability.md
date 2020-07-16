@@ -3,7 +3,7 @@ Only (truncated) uniform prior probabilities are allowed for now. The prior boun
 |Model parameter | Lower bound|Upper bound|
 |:---|:---|:---|
 |# of layer|[k_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#k_min)| [k_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#k_max)|
-|Lauer bottom depth|[z_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#z_min)| [z_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#z_max)|
+|Layer bottom depth|[z_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#z_min)| [z_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#z_max)|
 |Vs|[vs_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vs_min)| [vs_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vs_max)|
 |Vp|[vp_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vp_min)| [vp_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vp_max)|
 |Standard deviation of receiver function noise|[sig_rf_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_rf_min)| [sig_rf_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_rf_max)|
