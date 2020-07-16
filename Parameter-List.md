@@ -121,14 +121,20 @@ The standard deviation of random perturbation amount added to the standard devia
 * Type: Double precision
 
 
-## Velocity model
+## Forward computation 
 
-## vmod_in
+### vmod_in
 
 Input filename that contains a velocity model for the forward computation.
 * Type: Character (length=200)
 
-## MCMC
+### noise_added
+
+Standard deviation of noise added to forward computation results. 
+
+* Type: Double precision 
+
+## Inversion
 
 ### n_iter
 The number of total iterations for the inversion, which includes the burn-in period.
