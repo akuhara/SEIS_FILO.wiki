@@ -235,13 +235,13 @@ The density of the bottom half-space layer (km/s). The default value is 4.6 km/s
 If this parameter is set to ".true." (or "T"), velocity anomalies are solved for instead of the absolute  values. These anomalies are defined relative to a reference velocity model given by users. 
 * Type: Logical
 
-### sig_dvp
+### dvp_sig
 The standard deviation of Gaussian prior probability for Vp anomaly.
 This parameter is valid only if [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) 
 is true. 
 * Type: double precision 
 
-### sig_dvs
+### dvs_sig
 The standard deviation of Gaussian prior probability for Vs anomaly.
 This parameter is valid only if [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) 
 is true. 
