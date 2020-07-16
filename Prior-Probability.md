@@ -1,4 +1,4 @@
-Only (truncated) uniform prior probabilities are allowed for now. The prior bounds can be adjusted through the parameters below.
+User can adjust lower and upper bounds of uniform prior probabilities via the parameters listed below.
 
 |Model parameter | Lower bound|Upper bound|
 |:---|:---|:---|
