@@ -32,6 +32,9 @@ The phase-type of surface waves. L: Love-wave wave (not supported yet), R: Rayle
 
 ### n_mode
 The number of mode for surface waves. 0: fundamental mode, 1: 1st overtone, ...
+
+**Note:** If this parameter is set to be less than 0, full search mode is activated. See [here](https://github.com/akuhara/SEIS_FILO/wiki/Surface-Wave) for more details. 
+ 
 * Type: Integer
 
 ### n_disp
