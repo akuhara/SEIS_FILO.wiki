@@ -14,5 +14,5 @@ If [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solv
 
 |Model parameter | Standard deviation (km/s) |
 |:---|:---|
-|Vp anomaly|[sig_dvp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_dvp) |
-|Vs anomaly|[sig_dvs](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_dvs) |
+|Vp anomaly|[dvp_sig](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dvp_sig) |
+|Vs anomaly|[dvs_sig](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#dvs_sig) |
