@@ -227,8 +227,9 @@ If this parameter is set to ".true." (or "T"), velocity anomalies are solved for
 * Type: Logical
 
 ### ref_vmod_in
-A filename that contains a reference veloxity model. This parameter is valid only if [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) 
+A filename that contains a reference velocity model. This parameter is valid only if [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) 
 is true. 
+* Type: Character (length=200)
 
 
 ### dev_z
