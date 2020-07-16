@@ -9,3 +9,10 @@ User can adjust lower and upper bounds of uniform prior probabilities via the pa
 |Standard deviation of receiver function noise|[sig_rf_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_rf_min)| [sig_rf_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_rf_max)|
 |Standard deviation of phase velocity noise|[sig_c_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_c_min)| [sig_c_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_c_max)|
 |Standard deviation of group velocity noise|[sig_u_min](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_u_min)| [sig_u_max](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_u_max)|
+
+If [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) is true, Gaussian-type priors with zero-mean are assumed for the velocity anomalies. The standard deviation can be adjusted by the parameters below.
+
+|Model parameter | Standard deviation (km/s) |
+|:---|:---|
+|Vp anomaly|[sig_dvp](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_dvp) |
+|Vs anomaly|[sig_dvs](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#sig_dvs) |
