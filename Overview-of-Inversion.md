@@ -1,0 +1,1 @@
+A program `joint_inv` performs transdimensional inversion of receiver functions and surface wave dispersion curves. The term  "transdimensional" represents 
