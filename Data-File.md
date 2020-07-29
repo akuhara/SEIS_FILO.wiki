@@ -9,7 +9,7 @@ __Format__
 |Phase velocity (km/s)|Data availability (T or F)| Group velocity (km/s)|Data availability (T or F)|
 
 * Ascending order is assumed in terms of frequency (the first line must contain measurements at [fmin](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#fmin)).
-* Example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joint_inv/rayleigh.0th).
+* Example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joint_inv/case_1_recv_func_and_rayleigh/rayleigh.0th).
 
 ## Receiver functions
 
