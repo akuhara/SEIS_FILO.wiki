@@ -7,6 +7,8 @@ The joint inversion program, `joint_inv`,  evaluates the posterior probability d
 * P-wave velocity of each layer (optional; <img src="https://latex.codecogs.com/gif.latex?\alpha_i,&space;i=1&space;\cdots&space;k" title="\alpha_i, i=1 \cdots k" />)
 * Standard deviation of data noise (optional; <img src="https://latex.codecogs.com/gif.latex?\sigma_j,&space;j=1,&space;\cdots,&space;N_{data}" title="\sigma_j, j=1, \cdots, N_{data}" />)
 
+Alternatively, one can solve for velocity anomalies centered on the given reference velocity. This mode is activated by setting [solve_anomaly](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#solve_anomaly) to be 'T' in [the main parameter file](https://github.com/akuhara/SEIS_FILO/wiki/Main-Parameter-File). 
+
 
 ### Note 
 * The ocean and bottom half-space layers are not counted for <img src="https://latex.codecogs.com/gif.latex?k" title="k" />.
