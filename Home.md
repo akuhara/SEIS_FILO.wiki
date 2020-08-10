@@ -22,6 +22,7 @@ This package includes:
     * [Main Parameter File](https://github.com/akuhara/SEIS_FILO/wiki/Main-Parameter-File) (_all_)
     * [Data Summary File](https://github.com/akuhara/SEIS_FILO/wiki/Data-Summary-File) (_joint_inv_)
     * [Data File](https://github.com/akuhara/SEIS_FILO/wiki/Data-File) (_joint_inv_) 
+    * [Reference Velocity File](https://github.com/akuhara/SEIS_FILO/wiki/Reference-Velocity-File) (_joint_inv_, _optional_) 
     * [Velocity Model File](https://github.com/akuhara/SEIS_FILO/wiki/Velocity-Model-File) (_disper_fwd_ & _recv_func_fwd_)
     * [Parameter List](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List)
 * __Outputs__
