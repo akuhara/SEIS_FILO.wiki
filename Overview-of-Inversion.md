@@ -6,4 +6,8 @@ The inveresion aims to constrain parameters regarding 1-D seismic velocity struc
 
 The program is designed to allow users to input any number of data in any combination of different data types. Involving many inputs, however, often results in the difficulty in choosing appropriate weights for each data. To overcome this, hierarchical Bayesian method is adopted where standard deviation of data noise is treated as unknown parameter. 
 
+## Inversion scheme 
+
+
+
 
