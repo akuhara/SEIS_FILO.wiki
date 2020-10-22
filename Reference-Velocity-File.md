@@ -9,5 +9,5 @@ An example is [here](https://github.com/akuhara/SEIS_FILO/blob/master/sample/joi
 
 ## Note 
 * Depth increments must be constant.
-* The part shallower than the seafloor is ignored. The inversion fixes the Vp of the ocean layer at value of the parameter [vp_ocean](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vp_ocean) (1.0 km/s by default). 
+* The part shallower than the seafloor is ignored. The inversion fixes the Vp of the ocean layer at value of the parameter [vp_ocean](https://github.com/akuhara/SEIS_FILO/wiki/Parameter-List#vp_ocean) (1.5 km/s by default). 
 
